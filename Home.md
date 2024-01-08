@@ -1,1 +1,1 @@
-Welcome to the Pruebas2024 wiki
+Weo the Pruebas2024 wiki
